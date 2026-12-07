@@ -1,6 +1,6 @@
 cask "native-screen" do
-  version "1.0.12"
-  sha256 "6899d39a42062257e356ad965a6c27d45a56aa34f27ce1ccfe9bebdb0b3110fb"
+  version "1.0.13"
+  sha256 "31ceb136baf1184aecb2e7a02c7fd769934d6c0d4ce8695d48e42fc6ee470875"
 
   url "https://github.com/maitrungduc1410/NativeScreen/releases/download/v#{version}/NativeScreen.dmg"
   name "Native Screen"
